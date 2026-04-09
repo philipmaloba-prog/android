@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Healthy_Tips">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Healthy Recipes"
+            android:textSize="25sp"
+            android:textStyle="italic"
+            android:textColor="#000000"
+            android:textAlignment="center"
+            android:padding="10dp"
+            android:layout_marginTop="20dp"
+            android:background="#0691D0"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/image6"
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Healthy_Recipes\n1.Drinks\nSome drinks are good for someone's health like milk and especially water for your body to undergo dehydration.\n\n2.Grilled Chicken\nLow grilled chicken served with some vegetables and also the chicken is fried.\n\n3.Boiled Eggs\nRich in proteins and is very very easy to prepare."
+            android:textSize="20sp"/>
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
